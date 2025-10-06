@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه تخصصی دوربین مداربسته | امنیت حرفه‌ای برای خانه و کسب‌وکار</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="style.css" rel="stylesheet" type="text/css">
+</head>
+<body class="relative">
+    <!-- Header -->
+    <header class="gradient-header text-white py-4 shadow-lg">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <i class="fas fa-camera text-2xl mr-2"></i>
+                    <h1 class="text-2xl font-bold">دوربین مارکت</h1>
+                </div>
+                
+                <div class="flex items-center space-x-4 space-x-reverse">
+                    <div class="relative hidden md:block">
+                        <input type="text" placeholder="جستجوی محصولات..." class="pr-10 pl-4 py-2 rounded-full text-gray-800 focus:outline-none search-box w-64">
+                        <i class="fas fa-search absolute left-3 top-3 text-gray-500"></i>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4 space-x-reverse">
+                        <a href="#" class="text-white hover:text-gray-200">
+                            <i class="fas fa-user text-xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-gray-200 relative">
+                            <i class="fas fa-shopping-cart text-xl"></i>
+                            <span class="absolute -top-2 -right-2 bg-yellow-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                        </a>
+                        <a href="#" class="text-white hover:text-gray-200">
+                            <i class="fas fa-heart text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 space-x-reverse">
+                    <a href="#" class="nav-link text-gray-700 font-medium">صفحه اصلی</a>
+                    <a href="products.html" class="nav-link text-gray-700 font-medium">محصولات</a>
+                    <a href="#" class="nav-link text-gray-700 font-medium">دوربین های تحت شبکه</a>
+                    <a href="#" class="nav-link text-gray-700 font-medium">دوربین های آنالوگ</a>
+                    <a href="#" class="nav-link text-gray-700 font-medium">دوربین های بی سیم</a>
+                    <a href="#" class="nav-link text-gray-700 font-medium">درباره ما</a>
+                    <a href="#" class="nav-link text-gray-700 font-medium">تماس با ما</a>
+                </div>
+                
+                <div class="flex items-center">
+                    <a href="tel:+982188776655" class="flex items-center text-gray-700 hover:text-red-500">
+                        <i class="fas fa-phone-alt ml-2"></i>
+                        <span class="hidden md:inline">021-88776655</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white py-2 px-4 shadow-lg rounded-lg mt-2">
+                <a href="#" class="block py-2 text-gray-700 hover:text-red-500">صفحه اصلی</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-red-500">محصولات</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-red-500">دوربین های تحت شبکه</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-red-500">دوربین های آنالوگ</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-red-500">دوربین های بی سیم</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-red-500">درباره ما</a>
+                <a href="#" class="block py-2 text-gray-700 hover:text-red-500">تماس با ما</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">امنیت حرفه‌ای برای خانه و کسب‌وکار شما</h1>
+            <p class="text-xl mb-8 max-w-3xl mx-auto">با بهترین و باکیفیت‌ترین دوربین‌های مداربسته، محیط زندگی و کار خود را ایمن کنید</p>
+            <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4 space-x-reverse">
+                <a href="#" class="btn-primary text-white px-8 py-3 rounded-full font-bold inline-block">مشاهده محصولات</a>
+                <a href="#" class="bg-white text-red-600 px-8 py-3 rounded-full font-bold inline-block hover:bg-gray-100">مشاوره رایگان</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">چرا دوربین مارکت؟</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">ما با سال‌ها تجربه در زمینه فروش و نصب دوربین‌های مداربسته، بهترین خدمات را به شما ارائه می‌دهیم</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center p-6 rounded-lg hover:shadow-lg transition-all">
+                    <div class="feature-icon rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-alt text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">گارانتی 24 ماهه</h3>
+                    <p class="text-gray-600">تمام محصولات ما با گارانتی 24 ماهه ارائه می‌شوند</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-lg hover:shadow-lg transition-all">
+                    <div class="feature-icon rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-truck text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">ارسال سریع</h3>
+                    <p class="text-gray-600">ارسال سریع به تمام نقاط کشور در کمترین زمان ممکن</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-lg hover:shadow-lg transition-all">
+                    <div class="feature-icon rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-headset text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">پشتیبانی 24/7</h3>
+                    <p class="text-gray-600">پشتیبانی تلفنی و آنلاین در تمام ساعات شبانه‌روز</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-lg hover:shadow-lg transition-all">
+                    <div class="feature-icon rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-certificate text-red-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-800">محصولات اصل</h3>
+                    <p class="text-gray-600">تمامی محصولات ما اورجینال و با ضمانت اصالت کالا هستند</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">دسته‌بندی محصولات</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">انواع دوربین‌های مداربسته با کاربردهای مختلف</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <a href="#" class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-all">
+                    <img src="img/d (1).png" alt="دوربین تحت شبکه" class="w-full h-40 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800">دوربین تحت شبکه</h3>
+                        <p class="text-gray-600 text-sm mt-1">مشاهده محصولات</p>
+                    </div>
+                </a>
+                
+                <a href="#" class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-all">
+                    <img src="img/d (2).png" alt="دوربین آنالوگ" class="w-full h-40 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800">دوربین آنالوگ</h3>
+                        <p class="text-gray-600 text-sm mt-1">مشاهده محصولات</p>
+                    </div>
+                </a>
+                
+                <a href="#" class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-all">
+                    <img src="img/d (7).png" alt="دوربین بی سیم" class="w-full h-40 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800">دوربین بی سیم</h3>
+                        <p class="text-gray-600 text-sm mt-1">مشاهده محصولات</p>
+                    </div>
+                </a>
+                
+                <a href="#" class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-all">
+                    <img src="img/d (4).png" alt="لوازم جانبی" class="w-full h-40 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800">لوازم جانبی</h3>
+                        <p class="text-gray-600 text-sm mt-1">مشاهده محصولات</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Products -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800">پرفروش‌ترین محصولات</h2>
+                    <p class="text-gray-600 mt-2">محصولات پرفروش و پرطرفدار ما</p>
+                </div>
+                <a href="#" class="mt-4 md:mt-0 text-red-500 font-medium hover:text-red-700 flex items-center">
+                    مشاهده همه محصولات
+                    <i class="fas fa-arrow-left mr-2"></i>
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden relative">
+                    <div class="discount-badge rounded-full px-3 py-1 text-xs font-bold">15% تخفیف</div>
+                    <img src="img/d (1).png" alt="دوربین امنیتی HD" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین امنیتی HD</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 4K - دید در شب 30 متر</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <div>
+                                <span class="text-gray-500 line-through text-sm">150 تومن</span>
+                                <span class="text-red-500 font-bold block">120 تومن</span>
+                            </div>
+                            <div class="flex space-x-2 space-x-reverse">
+                                <button class="bg-red-500 text-white p-2 rounded-full hover:bg-red-600">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                                <button class="bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden relative">
+                    <img src="img/p (2).png" alt="دوربین بی‌سیم" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین بی‌سیم</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 1080p - اتصال WiFi</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <div>
+                                <span class="text-red-500 font-bold block">150 تومن</span>
+                            </div>
+                            <div class="flex space-x-2 space-x-reverse">
+                                <button class="bg-red-500 text-white p-2 rounded-full hover:bg-red-600">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                                <button class="bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden relative">
+                    <div class="discount-badge rounded-full px-3 py-1 text-xs font-bold">10% تخفیف</div>
+                    <img src="img/d (3).png" alt="دوربین فضای باز" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین فضای باز</h3>
+                        <p class="text-gray-600 text-sm mb-2">مقاوم در برابر آب و گردوغبار</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <div>
+                                <span class="text-gray-500 line-through text-sm">220 تومن</span>
+                                <span class="text-red-500 font-bold block">200 تومن</span>
+                            </div>
+                            <div class="flex space-x-2 space-x-reverse">
+                                <button class="bg-red-500 text-white p-2 rounded-full hover:bg-red-600">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                                <button class="bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden relative">
+                    <img src="img/p (4).png" alt="دوربین گنبدی" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین گنبدی</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 5MP - زاویه دید 360 درجه</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <div>
+                                <span class="text-red-500 font-bold block">180 تومن</span>
+                            </div>
+                            <div class="flex space-x-2 space-x-reverse">
+                                <button class="bg-red-500 text-white p-2 rounded-full hover:bg-red-600">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </button>
+                                <button class="bg-gray-200 text-gray-700 p-2 rounded-full hover:bg-gray-300">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer -->
+    <section class="py-12 bg-gradient-to-r from-red-500 to-red-700 text-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-4">پیشنهاد ویژه!</h2>
+                    <p class="text-xl mb-6">بسته کامل دوربین مداربسته 4 کاناله با 20% تخفیف</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-2"></i>
+                            <span>4 دوربین با کیفیت 5MP</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-2"></i>
+                            <span>ضبط کننده 4 کاناله</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-2"></i>
+                            <span>هارد دیسک 1 ترابایت</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle mr-2"></i>
+                            <span>نصب رایگان در تهران</span>
+                        </li>
+                    </ul>
+                    <div class="flex items-center">
+                        <span class="text-3xl font-bold">450 تومن</span>
+                        <span class="bg-white text-red-500 px-3 py-1 rounded-full text-sm font-bold mr-4">20% تخفیف</span>
+                        <span class="text-gray-200 line-through">390&nbsp;تومن&nbsp;</span>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative">
+                        <img src="img/p (1).png" alt="پکیج دوربین مداربسته" class="rounded-lg shadow-xl w-full max-w-md">
+                        <div class="absolute -bottom-4 -right-4 bg-yellow-400 text-gray-900 px-4 py-2 rounded-lg font-bold">
+                            فقط تا پایان این هفته
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Products -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-800">همه محصولات</h2>
+                    <p class="text-gray-600 mt-2">مجموعه کامل محصولات دوربین مداربسته</p>
+                </div>
+                <div class="mt-4 md:mt-0">
+                    <select class="border border-gray-300 rounded-full px-4 py-2 focus:outline-none focus:ring-2 focus:ring-red-500">
+                        <option>مرتب سازی بر اساس</option>
+                        <option>پرفروش‌ترین</option>
+                        <option>جدیدترین</option>
+                        <option>ارزان‌ترین</option>
+                        <option>گران‌ترین</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Dynamic products will be loaded here -->
+                <!-- For demo purposes, we'll show 8 products -->
+                <div class="product-card bg-white rounded-lg overflow-hidden">
+                    <img src="img/d (1).png" alt="دوربین مداربسته" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین مداربسته مدل A1</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 1080p - دید در شب 20 متر</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-red-500 font-bold">95 تومن</span>
+                            <button class="bg-red-500 text-white px-3 py-1 rounded-full text-sm hover:bg-red-600">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-lg overflow-hidden">
+                    <img src="img/p (2).png" alt="دوربین مداربسته" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین مداربسته مدل B2</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 4K - ضد آب</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-red-500 font-bold">135 تومن</span>
+                            <button class="bg-red-500 text-white px-3 py-1 rounded-full text-sm hover:bg-red-600">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-lg overflow-hidden">
+                    <img src="img/p (3).png" alt="دوربین مداربسته" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین مداربسته مدل C3</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 5MP - زاویه دید 90 درجه</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-red-500 font-bold">110 تومن</span>
+                            <button class="bg-red-500 text-white px-3 py-1 rounded-full text-sm hover:bg-red-600">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-lg overflow-hidden">
+                    <img src="img/d (8).png" alt="دوربین مداربسته" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین مداربسته مدل D4</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 2K - اتصال WiFi</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-red-500 font-bold">125 تومن</span>
+                            <button class="bg-red-500 text-white px-3 py-1 rounded-full text-sm hover:bg-red-600">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-lg overflow-hidden">
+                    <img src="img/d (5).png" alt="دوربین مداربسته" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین مداربسته مدل E5</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 1080p - دید در شب 25 متر</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-red-500 font-bold">90 تومن</span>
+                            <button class="bg-red-500 text-white px-3 py-1 rounded-full text-sm hover:bg-red-600">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-lg overflow-hidden">
+                    <img src="img/d (6).png" alt="دوربین مداربسته" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین مداربسته مدل F6</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 4K - ضد آب و گردوغبار</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-red-500 font-bold">150 تومن</span>
+                            <button class="bg-red-500 text-white px-3 py-1 rounded-full text-sm hover:bg-red-600">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-lg overflow-hidden">
+                    <img src="img/d (7).png" alt="دوربین مداربسته" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین مداربسته مدل G7</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 5MP - زاویه دید 360 درجه</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-red-500 font-bold">175 تومن</span>
+                            <button class="bg-red-500 text-white px-3 py-1 rounded-full text-sm hover:bg-red-600">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card bg-white rounded-lg overflow-hidden">
+                    <img src="img/d (8).png" alt="دوربین مداربسته" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg text-gray-800 mb-1">دوربین مداربسته مدل H8</h3>
+                        <p class="text-gray-600 text-sm mb-2">رزولوشن 2K - اتصال WiFi و PoE</p>
+                        <div class="flex items-center justify-between mt-4">
+                            <span class="text-red-500 font-bold">140 تومن</span>
+                            <button class="bg-red-500 text-white px-3 py-1 rounded-full text-sm hover:bg-red-600">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-10">
+                <button class="btn-outline border border-red-500 text-red-500 px-6 py-2 rounded-full font-medium hover:bg-red-500 hover:text-white">
+                    مشاهده محصولات بیشتر
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">نظرات مشتریان</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">تجربیات مشتریان ما از محصولات و خدمات دوربین مارکت</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center text-red-500 mr-4">
+                            <i class="fas fa-user text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">علیرضا محمدی</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">دوربین‌هایی که از این سایت خریدم واقعا باکیفیت و با قیمت مناسب بودند. پشتیبانی هم عالی جوابگو بودند.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center text-red-500 mr-4">
+                            <i class="fas fa-user text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">فاطمه احمدی</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">برای مغازه‌ام دوربین خریدم و تیم نصبشون هم کارشون رو حرفه‌ای انجام دادن. واقعا راضی هستم.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full bg-red-100 flex items-center justify-center text-red-500 mr-4">
+                            <i class="fas fa-user text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">محمد حسینی</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">بعد از مقایسه چند سایت، نهایتا از دوربین مارکت خرید کردم و پشیمون نشدم. کیفیت محصولات و خدمات پس از فروش عالیه.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands -->
+    <section class="py-12 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">برندهای معتبر</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">ما با بهترین برندهای دنیا همکاری می‌کنیم</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+                <div class="bg-white p-6 rounded-lg flex items-center justify-center">
+                    <img src="img/p (1).png" alt="Dahua" class="h-12">
+                </div>
+                <div class="bg-white p-6 rounded-lg flex items-center justify-center">
+                    <img src="img/p (2).png" alt="Hikvision" class="h-12">
+                </div>
+                <div class="bg-white p-6 rounded-lg flex items-center justify-center">
+                    <img src="img/p (3).png" alt="Axis" class="h-12">
+                </div>
+                <div class="bg-white p-6 rounded-lg flex items-center justify-center">
+                    <img src="img/p (4).png" alt="Sony" class="h-12">
+                </div>
+                <div class="bg-white p-6 rounded-lg flex items-center justify-center">
+                    <img src="img/p (1).png" alt="Bosch" class="h-12">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-12 bg-red-600 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">عضویت در خبرنامه</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">با عضویت در خبرنامه از آخرین تخفیف‌ها و محصولات جدید مطلع شوید</p>
+            
+            <form class="max-w-md mx-auto flex">
+                <input type="email" placeholder="آدرس ایمیل شما" class="flex-grow px-4 py-3 rounded-r-full focus:outline-none text-gray-800">
+                <button type="submit" class="bg-gray-900 text-white px-6 py-3 rounded-l-full font-bold hover:bg-gray-800">
+                    عضویت
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 flex items-center">
+                        <i class="fas fa-camera mr-2"></i>
+                        دوربین مارکت
+                    </h3>
+                    <p class="text-gray-400 mb-4">ارائه‌دهنده بهترین و باکیفیت‌ترین دوربین‌های مداربسته با گارانتی و پشتیبانی معتبر</p>
+                    <div class="flex space-x-4 space-x-reverse">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-telegram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">لینک‌های مفید</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">صفحه اصلی</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">محصولات</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">مقالات آموزشی</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">سوالات متداول</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">تماس با ما</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">خدمات مشتریان</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">پیگیری سفارش</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">شرایط بازگشت</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">گارانتی محصولات</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">حریم خصوصی</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">قوانین و مقررات</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">تماس با ما</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-red-500 mr-2"></i>
+                            <span class="text-gray-400">تهران، خیابان آزادی، پلاک 123</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-red-500 mr-2"></i>
+                            <span class="text-gray-400">021-88776655</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-red-500 mr-2"></i>
+                            <span class="text-gray-400">info@dorbinmarket.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-clock text-red-500 mr-2"></i>
+                            <span class="text-gray-400">شنبه تا پنجشنبه: 9 صبح تا 6 عصر</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-6 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2025 دوربین مارکت. تمامی حقوق محفوظ است.</p>
+                <div class="flex space-x-4 space-x-reverse">
+                    <img src="img/poster 2.png" alt="زرین‌پال" class="h-8">
+                    <img src="img/poster 2.png" alt="پاسارگاد" class="h-8">
+                    <img src="img/poster 2.png" alt="سامان" class="h-8">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top bg-red-500 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-red-600">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Mobile Search -->
+    <div id="mobile-search" class="fixed inset-0 bg-black bg-opacity-90 z-50 hidden flex items-center justify-center p-4">
+        <div class="w-full max-w-md">
+            <div class="relative">
+                <input type="text" placeholder="جستجوی محصولات..." class="w-full px-6 py-4 rounded-full text-gray-800 focus:outline-none">
+                <button id="close-search" class="absolute left-6 top-4 text-gray-500">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Back to top button
+        const backToTopButton = document.querySelector('.back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('show');
+            } else {
+                backToTopButton.classList.remove('show');
+            }
+        });
+        
+        // Mobile search toggle
+        const searchIcon = document.querySelector('.fa-search');
+        const mobileSearch = document.getElementById('mobile-search');
+        const closeSearch = document.getElementById('close-search');
+        
+        searchIcon.addEventListener('click', () => {
+            mobileSearch.classList.remove('hidden');
+        });
+        
+        closeSearch.addEventListener('click', () => {
+            mobileSearch.classList.add('hidden');
+        });
+        
+        // Smooth scrolling for all links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
